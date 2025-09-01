@@ -1,0 +1,36 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: #4c5282;
+}
+
+h1 {
+    font-size: x-large;
+    color: #808171
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+}
+
+.img-portfolio {
+    border: 10px solid #c6c5b1;
+}
+
+#box {
+    background-color: #e7e8d8;
+    padding: 10px;
+}
+
+#menu {
+    background-color: #c6c5b1;
+    padding: 10px;
+}
+
+#main, #main>img {
+    max-width: 900px;
+}
